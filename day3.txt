@@ -1,0 +1,121 @@
+=================================================================
+
+using System;
+using System.Threading;
+
+namespace ThreadStartExample
+{
+    class Program
+    {
+        static void PrintMessage()
+        {
+            Console.WriteLine("Hello from Thread!");
+        }
+
+        static void Main(string[] args)
+        {
+            // Create thread using ThreadStart
+            Thread t1 = new Thread(new ThreadStart(PrintMessage));
+
+            // Start thread
+            t1.Start();
+
+            Console.ReadLine();
+        }
+    }
+}
+
+
+======================================
+
+
+using System;
+using System.Threading;
+
+namespace ParameterizedThreadExample
+{
+    class Program
+    {
+        static void PrintMessage(object obj)
+        {
+            string name = (string)obj;
+
+            Console.WriteLine("Hello " + name);
+        }
+
+        static void Main(string[] args)
+        {
+            // Create thread using ParameterizedThreadStart
+            Thread t1 = new Thread(
+                new ParameterizedThreadStart(PrintMessage)
+            );
+
+            // Pass parameter while starting thread
+            t1.Start("Rahul");
+
+            Console.ReadLine();
+        }
+    }
+}
+
+
+==================================
+using System;
+using System.Threading;
+
+namespace ThreadLockExample
+{
+    class Program
+    {
+        // Shared counter
+        static int count = 0;
+
+        // Shared lock object
+        static object obj = new object();
+
+        // Method executed by both threads
+        static void Increment()
+        {
+            for (int i = 1; i <= 5; i++)
+            {
+                lock (obj)
+                {
+                    count++;
+
+                    Console.WriteLine(
+                        Thread.CurrentThread.Name + " : " + count
+                    );
+                }
+
+                // Optional: pause to make thread execution easier to observe
+                Thread.Sleep(100);
+            }
+        }
+
+        static void Main(string[] args)
+        {
+            // Create two threads
+            Thread t1 = new Thread(Increment);
+            Thread t2 = new Thread(Increment);
+
+            // Assign thread names
+            t1.Name = "Thread 1";
+            t2.Name = "Thread 2";
+
+            Console.WriteLine("Starting Threads...\n");
+
+            // Start both threads
+            t1.Start();
+            t2.Start();
+
+            // Wait until both threads complete
+            t1.Join();
+            t2.Join();
+
+            Console.WriteLine("\nBoth threads completed.");
+            Console.WriteLine("Final Count: " + count);
+
+            Console.ReadLine();
+        }
+    }
+}
