@@ -1,0 +1,19 @@
+@model List<Employee>
+<h2>@ViewData["Heading"]</h2>
+@if (TempData["SuccessMessage"] != null) { <div class="alert alert-success">@TempData["SuccessMessage"]</div> }
+<form method="get" asp-action="Index" class="row g-2 mb-3">
+  <div class="col-md-4"><input name="searchName" value="@ViewBag.SearchName" class="form-control" placeholder="Search by name" /></div>
+  <div class="col-md-4">
+    <select name="designation" class="form-select">
+      <option value="">All designations</option>
+      @foreach (var d in (string[])ViewBag.Designations) { <option value="@d" selected="@(ViewBag.SelectedDesignation as string == d)">@d</option> }
+    </select>
+  </div>
+  <div class="col-md-4"><button class="btn btn-primary">Search</button> <a asp-action="Index" class="btn btn-secondary">Clear</a></div>
+</form>
+<a asp-action="Create" class="btn btn-success mb-3">Add Employee</a>
+<table class="table table-bordered table-striped">
+<thead><tr><th>ID</th><th>Name</th><th>Email</th><th>Designation</th><th>Action</th></tr></thead>
+<tbody>
+@foreach (var e in Model) { <tr><td>@e.EmployeeId</td><td>@e.Name</td><td>@e.Email</td><td>@e.Designation</td><td><a asp-controller="Employee" asp-action="Details" asp-route-id="@e.EmployeeId">Details</a></td></tr> }
+</tbody></table>

@@ -1,0 +1,5 @@
+@model List<Department>
+<h2>@ViewData["Heading"]</h2>
+<table class="table table-bordered"><thead><tr><th>ID</th><th>Department</th><th>HOD</th><th>Details</th></tr></thead><tbody>
+@foreach (var d in Model) { <tr><td>@d.DepartmentId</td><td>@d.DepartmentName</td><td>@d.HODName</td><td><a href="/College/Departments/@d.DepartmentId">Details</a></td></tr> }
+</tbody></table>

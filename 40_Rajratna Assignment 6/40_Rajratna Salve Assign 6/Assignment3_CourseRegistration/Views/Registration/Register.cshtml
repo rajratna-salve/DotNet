@@ -1,0 +1,15 @@
+@model CourseRegistrationViewModel
+<h2>Course Registration</h2>
+<p class="text-muted">@ViewData["Instructions"]</p>
+@if (TempData["SuccessMessage"] != null) { <div class="alert alert-success">@TempData["SuccessMessage"]</div> }
+<form asp-controller="Registration" asp-action="Register" method="post">
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<div class="mb-2"><label asp-for="Name">Student Name</label><input asp-for="Name" class="form-control" /><span asp-validation-for="Name" class="text-danger"></span></div>
+<div class="mb-2"><label asp-for="Email"></label><input asp-for="Email" class="form-control" /><span asp-validation-for="Email" class="text-danger"></span></div>
+<div class="mb-2"><label asp-for="MobileNumber"></label><input asp-for="MobileNumber" class="form-control" /><span asp-validation-for="MobileNumber" class="text-danger"></span></div>
+<div class="mb-2"><label asp-for="Age"></label><input asp-for="Age" class="form-control" /><span asp-validation-for="Age" class="text-danger"></span></div>
+<div class="mb-2"><label asp-for="SelectedCourseId">Select Course</label><select asp-for="SelectedCourseId" asp-items="Model.AvailableCourses" class="form-select"><option value="0">Select Course</option></select><span asp-validation-for="SelectedCourseId" class="text-danger"></span></div>
+<input asp-for="RegistrationDate" type="hidden" />
+<button class="btn btn-primary">Register</button>
+</form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

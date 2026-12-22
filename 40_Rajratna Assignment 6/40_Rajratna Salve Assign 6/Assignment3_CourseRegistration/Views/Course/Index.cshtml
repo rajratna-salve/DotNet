@@ -1,0 +1,13 @@
+@model List<Course>
+<h2>Available Courses</h2>
+<p class="text-primary">@ViewBag.WelcomeMessage</p>
+<form method="get" action="/Courses" class="row g-2 mb-3">
+<div class="col-md-5"><input name="search" value="@ViewBag.Search" class="form-control" placeholder="Search course name" /></div>
+<div class="col-md-4"><select name="duration" class="form-select"><option value="">All durations</option>
+@foreach (var d in Model.Select(c => c.Duration).Distinct()) { <option value="@d" selected="@(ViewBag.Duration as string == d)">@d</option> }
+</select></div>
+<div class="col-md-3"><button class="btn btn-primary">Filter</button> <a href="/Courses" class="btn btn-secondary">Clear</a></div>
+</form>
+<div class="row">
+@foreach (var c in Model) { <div class="col-md-4 mb-3"><div class="card h-100"><div class="card-body"><h5>@c.CourseName</h5><p>@c.Description</p><p><b>Duration:</b> @c.Duration</p><p><b>Fees:</b> @c.Fees</p><a href="/Courses/Details/@c.CourseId" class="btn btn-outline-primary">Details</a></div></div></div> }
+</div>
