@@ -1,0 +1,43 @@
+ASSIGNMENT 1: EMPLOYEE MANAGEMENT SYSTEM
+
+Problem Statement:
+Develop an Employee Management System using ASP.NET Core MVC to manage employee information and display employee details.
+
+Requirements:
+1. Create an Employee Model with:
+   - EmployeeId
+   - Name
+   - Email
+   - MobileNumber
+   - Age
+   - Gender
+   - Designation
+   - Salary
+   - JoiningDate
+
+2. Apply Data Annotations for validation:
+   - Name is required.
+   - Email must have a valid email format.
+   - Age must be between 21 and 60.
+   - Salary must be greater than zero.
+   - Designation is required.
+   - JoiningDate is required.
+
+3. Create an EmployeeController with:
+   - Index(): Display all employees.
+   - Details(int id): Display employee details.
+   - Create(): Display the employee registration form.
+   - Create(Employee employee): Accept and validate employee details.
+
+4. Use strongly typed views to display employee information.
+5. Use ViewBag to populate a Designation dropdown list.
+6. Use ViewData to display the page heading.
+7. Use TempData to display a successful employee registration message.
+8. Create a common Layout page containing a navigation menu and footer.
+9. Implement Attribute Routing for employee details.
+10. Use Tag Helpers for forms, links, input fields and validation messages.
+11. Use Query String to search and filter employees by name or designation.
+
+General Instructions:
+- Use in-memory collections (List) to store employee records.
+- Database integration is not required.

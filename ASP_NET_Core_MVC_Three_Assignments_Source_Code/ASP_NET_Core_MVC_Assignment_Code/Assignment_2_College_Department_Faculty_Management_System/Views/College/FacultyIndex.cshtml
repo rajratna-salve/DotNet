@@ -1,0 +1,13 @@
+@model List<FacultyViewModel>
+<h2>Faculty Members</h2>
+@if (TempData["SuccessMessage"] != null) { <div class="alert alert-success">@TempData["SuccessMessage"]</div> }
+<a href="/College/Faculty/Create" class="btn btn-success mb-3">Add Faculty</a>
+<table class="table table-bordered">
+    <thead><tr><th>ID</th><th>Name</th><th>Email</th><th>Designation</th><th>Department</th><th>Details</th></tr></thead>
+    <tbody>
+    @foreach (var f in Model)
+    {
+        <tr><td>@f.FacultyId</td><td>@f.Name</td><td>@f.Email</td><td>@f.Designation</td><td>@f.DepartmentName</td><td><a href="/College/Faculty/Details/@f.FacultyId">Details</a></td></tr>
+    }
+    </tbody>
+</table>

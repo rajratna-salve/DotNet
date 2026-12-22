@@ -1,0 +1,18 @@
+@model FacultyViewModel
+<h2>Faculty Registration</h2>
+<p>@ViewData["DepartmentInfo"]</p>
+<form asp-action="Create" asp-controller="College" method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <div class="mb-3"><label asp-for="Name"></label><input asp-for="Name" class="form-control" /><span asp-validation-for="Name" class="text-danger"></span></div>
+    <div class="mb-3"><label asp-for="Email"></label><input asp-for="Email" class="form-control" /><span asp-validation-for="Email" class="text-danger"></span></div>
+    <div class="mb-3"><label asp-for="Designation"></label><input asp-for="Designation" class="form-control" /><span asp-validation-for="Designation" class="text-danger"></span></div>
+    <div class="mb-3"><label asp-for="DepartmentId">Department</label>
+        <select asp-for="DepartmentId" class="form-select">
+            <option value="0">Select Department</option>
+            @foreach (var d in (List<Department>)ViewBag.Departments) { <option value="@d.DepartmentId">@d.DepartmentName</option> }
+        </select><span asp-validation-for="DepartmentId" class="text-danger"></span>
+    </div>
+    <button class="btn btn-primary" type="submit">Register Faculty</button>
+    <a href="/College/Faculty" class="btn btn-secondary">Back</a>
+</form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

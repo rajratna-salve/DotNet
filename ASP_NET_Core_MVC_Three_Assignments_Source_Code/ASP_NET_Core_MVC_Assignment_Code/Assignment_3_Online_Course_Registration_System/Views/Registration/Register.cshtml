@@ -1,0 +1,19 @@
+@model CourseRegistrationViewModel
+<h2>Course Registration</h2>
+@if (TempData["SuccessMessage"] != null) { <div class="alert alert-success">@TempData["SuccessMessage"]</div> }
+<div class="alert alert-info">@ViewBag.WelcomeMessage<br />@ViewData["Instructions"]</div>
+<form asp-action="Register" method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <div class="mb-3"><label asp-for="Name"></label><input asp-for="Name" class="form-control" /><span asp-validation-for="Name" class="text-danger"></span></div>
+    <div class="mb-3"><label asp-for="Email"></label><input asp-for="Email" class="form-control" /><span asp-validation-for="Email" class="text-danger"></span></div>
+    <div class="mb-3"><label asp-for="MobileNumber"></label><input asp-for="MobileNumber" class="form-control" /><span asp-validation-for="MobileNumber" class="text-danger"></span></div>
+    <div class="mb-3"><label asp-for="Age"></label><input asp-for="Age" class="form-control" /><span asp-validation-for="Age" class="text-danger"></span></div>
+    <div class="mb-3"><label asp-for="SelectedCourseId">Select Course</label>
+        <select asp-for="SelectedCourseId" class="form-select">
+            <option value="0">Select Course</option>
+            @foreach (var c in Model.AvailableCourses) { <option value="@c.CourseId">@c.CourseName - ₹@c.Fees</option> }
+        </select><span asp-validation-for="SelectedCourseId" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Submit Registration</button>
+</form>
+@section Scripts { <partial name="_ValidationScriptsPartial" /> }

@@ -1,0 +1,48 @@
+ASSIGNMENT 2: COLLEGE DEPARTMENT AND FACULTY MANAGEMENT SYSTEM
+
+Problem Statement:
+Develop a College Management System to manage departments and their faculty members.
+
+Requirements:
+1. Create a Department Model with:
+   - DepartmentId
+   - DepartmentName
+   - Description
+   - HODName
+
+2. Create a Faculty Model with:
+   - FacultyId
+   - Name
+   - Email
+   - Designation
+   - DepartmentId
+
+3. Create a Faculty ViewModel containing:
+   - Faculty details
+   - Department name
+   - List of available departments
+
+4. Create a DepartmentController with:
+   - Index(): Display all departments.
+   - Details(int id): Display department details.
+
+5. Create a FacultyController with:
+   - Index(): Display all faculty members.
+   - Create(): Display the faculty registration form.
+   - Create(FacultyViewModel model): Register a faculty member.
+
+6. Use ViewModel to display faculty information along with the associated department name.
+7. Use ViewBag to populate the department dropdown.
+8. Use ViewData to display department-related information.
+9. Use TempData to display a success message after faculty registration.
+10. Apply Data Annotations for validation of faculty details.
+11. Use Attribute Routing to create URLs such as:
+    - /College/Departments
+    - /College/Faculty/Details/1
+12. Create a common Layout page for navigation between Departments and Faculty.
+13. Use Tag Helpers for navigation links, forms and validation.
+
+General Instructions:
+- Use ASP.NET Core MVC architecture.
+- Use in-memory collections (List) to store data.
+- Database integration is not required.

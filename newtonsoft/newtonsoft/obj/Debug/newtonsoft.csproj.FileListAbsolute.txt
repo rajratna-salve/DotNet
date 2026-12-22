@@ -1,0 +1,10 @@
+C:\Users\CDAC\Downloads\newtonsoft\newtonsoft\bin\Debug\newtonsoft.exe.config
+C:\Users\CDAC\Downloads\newtonsoft\newtonsoft\bin\Debug\newtonsoft.exe
+C:\Users\CDAC\Downloads\newtonsoft\newtonsoft\bin\Debug\newtonsoft.pdb
+C:\Users\CDAC\Downloads\newtonsoft\newtonsoft\bin\Debug\Newtonsoft.Json.dll
+C:\Users\CDAC\Downloads\newtonsoft\newtonsoft\bin\Debug\Newtonsoft.Json.xml
+C:\Users\CDAC\Downloads\newtonsoft\newtonsoft\obj\Debug\newtonsoft.csproj.AssemblyReference.cache
+C:\Users\CDAC\Downloads\newtonsoft\newtonsoft\obj\Debug\newtonsoft.csproj.CoreCompileInputs.cache
+C:\Users\CDAC\Downloads\newtonsoft\newtonsoft\obj\Debug\newtonsoft.csproj.Up2Date
+C:\Users\CDAC\Downloads\newtonsoft\newtonsoft\obj\Debug\newtonsoft.exe
+C:\Users\CDAC\Downloads\newtonsoft\newtonsoft\obj\Debug\newtonsoft.pdb

@@ -1,0 +1,21 @@
+@model List<Course>
+<h2>Available Courses</h2>
+<form method="get" action="/Courses" class="row g-2 mb-3">
+    <div class="col-md-5"><input name="courseName" value="@ViewBag.CourseName" class="form-control" placeholder="Search course name" /></div>
+    <div class="col-md-3"><input name="duration" type="number" value="@ViewBag.Duration" class="form-control" placeholder="Duration (months)" /></div>
+    <div class="col-md-4"><button class="btn btn-primary">Filter</button> <a href="/Courses" class="btn btn-secondary">Clear</a></div>
+</form>
+<div class="row">
+@foreach (var c in Model)
+{
+    <div class="col-md-4 mb-3">
+        <div class="card h-100"><div class="card-body">
+            <h5 class="card-title">@c.CourseName</h5>
+            <p>@c.Description</p>
+            <p><strong>Duration:</strong> @c.Duration months</p>
+            <p><strong>Fees:</strong> ₹@c.Fees</p>
+            <a href="/Courses/Details/@c.CourseId" class="btn btn-primary">Details</a>
+        </div></div>
+    </div>
+}
+</div>

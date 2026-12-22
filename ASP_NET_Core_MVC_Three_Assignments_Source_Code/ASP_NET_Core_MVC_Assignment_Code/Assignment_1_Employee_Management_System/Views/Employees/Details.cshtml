@@ -1,0 +1,14 @@
+@model Employee
+<h2>Employee Details</h2>
+<dl class="row">
+    <dt class="col-sm-3">Employee ID</dt><dd class="col-sm-9">@Model.EmployeeId</dd>
+    <dt class="col-sm-3">Name</dt><dd class="col-sm-9">@Model.Name</dd>
+    <dt class="col-sm-3">Email</dt><dd class="col-sm-9">@Model.Email</dd>
+    <dt class="col-sm-3">Mobile</dt><dd class="col-sm-9">@Model.MobileNumber</dd>
+    <dt class="col-sm-3">Age</dt><dd class="col-sm-9">@Model.Age</dd>
+    <dt class="col-sm-3">Gender</dt><dd class="col-sm-9">@Model.Gender</dd>
+    <dt class="col-sm-3">Designation</dt><dd class="col-sm-9">@Model.Designation</dd>
+    <dt class="col-sm-3">Salary</dt><dd class="col-sm-9">@Model.Salary</dd>
+    <dt class="col-sm-3">Joining Date</dt><dd class="col-sm-9">@Model.JoiningDate?.ToString("dd-MM-yyyy")</dd>
+</dl>
+<a asp-action="Index" class="btn btn-secondary">Back</a>

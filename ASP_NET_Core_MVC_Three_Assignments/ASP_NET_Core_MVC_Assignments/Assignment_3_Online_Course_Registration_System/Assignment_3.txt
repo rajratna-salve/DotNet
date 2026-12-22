@@ -1,0 +1,60 @@
+ASSIGNMENT 3: ONLINE COURSE REGISTRATION SYSTEM
+
+Problem Statement:
+Develop an Online Course Registration System where students can view available courses and register for their preferred courses.
+
+Requirements:
+1. Create a Course Model with:
+   - CourseId
+   - CourseName
+   - Description
+   - Duration
+   - Fees
+
+2. Create a Student Model with:
+   - StudentId
+   - Name
+   - Email
+   - MobileNumber
+   - Age
+
+3. Create a CourseRegistration ViewModel containing:
+   - Student details
+   - Selected CourseId
+   - List of available courses
+   - RegistrationDate
+
+4. Create a CourseController with:
+   - Index(): Display all available courses.
+   - Details(int id): Display complete course details.
+
+5. Create a RegistrationController with:
+   - Register(): Display the registration form.
+   - Register(CourseRegistrationViewModel model): Process the registration.
+
+6. Use strongly typed views to display course details.
+7. Use ViewBag to display a welcome message.
+8. Use ViewData to display registration instructions.
+9. Use TempData to display a successful course registration message.
+10. Apply Data Annotations for:
+    - Required student name.
+    - Valid email address.
+    - Minimum age of 18.
+    - Required course selection.
+11. Use Tag Helpers for registration forms and navigation.
+12. Use Query String to filter courses based on duration or course name.
+13. Implement Attribute Routing for URLs such as:
+    - /Courses
+    - /Courses/Details/1
+    - /Registration/Register
+14. Create a common Layout page with Home, Courses and Registration menu options.
+
+General Instructions:
+- Use ASP.NET Core MVC architecture.
+- Maintain separate Models, Views and Controllers.
+- Use in-memory collections (List) to store data.
+- Database integration is not required.
+- Follow proper naming conventions.
+- Use validation messages wherever required.
+- Ensure all navigation links work correctly.
+- Implement all three assignments independently.

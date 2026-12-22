@@ -1,0 +1,9 @@
+@model Course
+<h2>Course Details</h2>
+<p><strong>ID:</strong> @Model.CourseId</p>
+<p><strong>Course:</strong> @Model.CourseName</p>
+<p><strong>Description:</strong> @Model.Description</p>
+<p><strong>Duration:</strong> @Model.Duration months</p>
+<p><strong>Fees:</strong> ₹@Model.Fees</p>
+<a href="/Registration/Register" class="btn btn-success">Register Now</a>
+<a href="/Courses" class="btn btn-secondary">Back to Courses</a>
