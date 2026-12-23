@@ -1,0 +1,113 @@
+﻿
+@{
+    ViewData["Title"] = "RazorSyntax";
+}
+
+<h1>RazorSyntax</h1>
+
+<p>Today: @DateTime.Now</p>
+
+<p>Year: @DateTime.Now.Year</p>
+
+
+<br></br>
+@{
+    string studentName = "Rahul Sharma";
+
+    int age = 21;
+
+    string course = "BCA";
+}
+
+<h2>Student Information</h2>
+
+<p>Name: @studentName</p>
+
+<p>Age: @age</p>
+
+<p>Course: @course</p>
+
+
+@{
+    int Age = 21;
+}
+
+@if (Age >= 18)
+{
+    <p>Student is eligible.</p>
+}
+else
+{
+    <p>Student is not eligible.</p>
+}
+
+
+@{
+    string status = "Active";
+}
+
+@if (status == "Active")
+{
+    <span class="badge bg-success">Active</span>
+}
+else
+{
+    <span class="badge bg-danger">Inactive</span>
+}
+
+@for (int i = 1; i <= 5; i++)
+{
+    <p>Student Number: @i</p>
+}
+
+
+@{
+    List<string> students = new List<string>
+    {
+        "Rahul",
+        "Amit",
+        "Priya",
+        "Neha"
+    };
+}
+
+<h3>Student List</h3>
+
+@foreach (var student in students)
+{
+    <p>@student</p>
+}
+
+@{
+    students = new List<string>
+    {
+        "Rahul",
+        "Amit",
+        "Priya"
+    };
+}
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Sr. No.</th>
+            <th>Student Name</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @{
+            int count = 1;
+        }
+
+        @foreach (var student in students)
+        {
+            <tr>
+                <td>@count</td>
+                <td>@student</td>
+            </tr>
+
+            count++;
+        }
+    </tbody>
+</table>

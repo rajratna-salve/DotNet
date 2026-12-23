@@ -1,0 +1,32 @@
+﻿@model List<WebApplication2.Models.Student>
+@{
+    ViewData["Title"] = "Details";
+}
+<h2>Student List</h2>
+
+<table class="table table-bordered">
+
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Course</th>
+            <th>Age</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var student in Model)
+        {
+            <tr>
+                <td>@student.StudentId</td>
+                <td>@student.Name</td>
+                <td>@student.Email</td>
+                <td>@student.Course</td>
+                <td>@student.Age</td>
+            </tr>
+        }
+    </tbody>
+
+</table>
