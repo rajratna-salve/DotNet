@@ -1,0 +1,66 @@
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\bin\Debug\net9.0\appsettings.json
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\bin\Debug\net9.0\StudentWebAPI.staticwebassets.endpoints.json
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\bin\Debug\net9.0\StudentWebAPI.exe
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\bin\Debug\net9.0\StudentWebAPI.deps.json
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\bin\Debug\net9.0\StudentWebAPI.runtimeconfig.json
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\bin\Debug\net9.0\StudentWebAPI.dll
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\bin\Debug\net9.0\StudentWebAPI.pdb
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.csproj.AssemblyReference.cache
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.AssemblyInfoInputs.cache
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.AssemblyInfo.cs
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.csproj.CoreCompileInputs.cache
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\scopedcss\bundle\StudentWebAPI.styles.css
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\StudentW.4818F5B7.Up2Date
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.dll
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\refint\StudentWebAPI.dll
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.pdb
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.genruntimeconfig.cache
+C:\Users\CDAC\Desktop\Ms.Net Aug-2026\StudentWebAPI\obj\Debug\net9.0\ref\StudentWebAPI.dll
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\bin\Debug\net9.0\appsettings.json
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\bin\Debug\net9.0\StudentWebAPI.staticwebassets.endpoints.json
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\bin\Debug\net9.0\StudentWebAPI.exe
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\bin\Debug\net9.0\StudentWebAPI.deps.json
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\bin\Debug\net9.0\StudentWebAPI.runtimeconfig.json
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\bin\Debug\net9.0\StudentWebAPI.dll
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\bin\Debug\net9.0\StudentWebAPI.pdb
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.csproj.AssemblyReference.cache
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.AssemblyInfoInputs.cache
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.AssemblyInfo.cs
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.csproj.CoreCompileInputs.cache
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\scopedcss\bundle\StudentWebAPI.styles.css
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\StudentW.4818F5B7.Up2Date
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.dll
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\refint\StudentWebAPI.dll
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.pdb
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\StudentWebAPI.genruntimeconfig.cache
+C:\Users\CDAC\Downloads\StudentWebAPI\StudentWebAPI\obj\Debug\net9.0\ref\StudentWebAPI.dll
